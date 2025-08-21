@@ -1,0 +1,44 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "dependencies": {
+    "axios": "^1.10.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.0",
+    "mongoose": "^7.8.7",
+    "nodemon": "^3.1.10"
+  },
+  "description": "THIS IS COUNSELLING SYSTEM",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js",
+     "start": "node index.js",
+  "server": "cd C:\\Users\\HP\\Downloads\\Online-counselling-app\\server && npm start",
+  "client": "cd C:\\Users\\HP\\Downloads\\Online-counselling-app\\client && npm start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wa8B4G/counselling-system.git"
+  },
+  "keywords": [
+    "node.js",
+    "html",
+    "javascript",
+    "react.js"
+  ],
+  "author": "Ebinum Clever (young prof)",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Wa8B4G/counselling-system/issues"
+  },
+  "homepage": "https://github.com/Wa8B4G/counselling-system#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+ "proxy": "http://localhost:3000"
+
+}
